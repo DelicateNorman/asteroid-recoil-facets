@@ -1,0 +1,13 @@
+moment, high-density deficit and concavity exact
+signed triangle and discriminant identities exact
+equality and sign controls 8/5 25/64 1/50
+equality and sign controls 9/5 25/54 2/25
+equality and sign controls 25/13 169/250 22/169
+unequal penalties 2 -625/165888 -1
+skew lattice 1 -1/162
+rejected penalty, representative or repetition
+rejected penalty, representative or repetition
+rejected penalty, representative or repetition
+rejected basis or empty list
+rejected coverage
+rejected coverage
